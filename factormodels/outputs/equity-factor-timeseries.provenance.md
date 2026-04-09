@@ -1,0 +1,25 @@
+# Provenance: Time Series & Factor Models in Equity Trading
+
+- **Date:** 2026-04-09
+- **Rounds:** 1 (5 parallel researchers; T4 neural nets handled by lead after researcher failure)
+- **Sources consulted:** 88+ unique sources across 5 research files
+- **Sources accepted:** 66 (survived citation verification and unified numbering)
+- **Sources rejected:** 0 dead links flagged; 7 claims flagged as editorial synthesis (⚑A–⚑G)
+- **Verification:** PASS WITH NOTES — 0 FATAL, 5 MAJOR (all addressed), 7 MINOR (most addressed)
+  - MAJOR-1: IPCA R² table relabeled to distinguish in-sample (1.83%) from OOS (0.57%)
+  - MAJOR-2: Post-2000 Sharpe ratios explicitly marked as author-computed estimates
+  - MAJOR-3: Fischer-Krauss LSTM flagged as single-study finding
+  - MAJOR-4: Chen-Pelger-Zhu conditional autoencoder claims softened; specific OOS numbers not available
+  - MAJOR-5: Kinlay 2026 transformer reference marked as non-peer-reviewed practitioner report
+  - MINOR-2: "~30 bps Sharpe" corrected to "~0.30 Sharpe ratio improvement"
+- **Plan:** outputs/.plans/equity-factor-timeseries.md
+- **Research files:**
+  - outputs/fundamental_factor_models.md (35KB, 581 lines — T1)
+  - outputs/T2_statistical_latent_factor_models.md (26KB, 386 lines — T2)
+  - outputs/T3_kalman_state_space_equity.md (42KB, 386 lines — T3)
+  - outputs/T5_cross_asset_equity_factors.md (52KB, 698 lines — T5)
+  - (T4 neural nets synthesized directly by lead from web search)
+- **Draft:** outputs/.drafts/equity-factor-timeseries-draft.md
+- **Cited version:** outputs/equity-factor-timeseries-cited.md
+- **Verification report:** outputs/equity-factor-timeseries-verification.md
+- **Final output:** outputs/equity-factor-timeseries.md
