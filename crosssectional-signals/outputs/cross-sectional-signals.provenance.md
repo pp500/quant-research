@@ -1,0 +1,21 @@
+# Provenance: Cross-Sectional Equity Signals and Portfolio Optimization in S&P 500
+
+- **Date:** 2026-04-10
+- **Rounds:** 1 (4 parallel researchers, 1 synthesis/verification pass by lead)
+- **Sources consulted:** 100+ unique sources across 4 research files
+- **Sources accepted:** 76 (survived citation verification and unified numbering)
+- **Sources rejected:** 0 dead links flagged (knowledge-cutoff-based research)
+- **Flagged claims:** 1 editorial synthesis [*F*A]
+  - [*F*A]: "BL + sentiment likely adds 0-50 bps annually over equal-weight after costs in S&P 500" — author's assessment from indirect evidence; no single paper makes this exact claim
+- **Verification:** PASS WITH NOTES — 0 FATAL, 0 MAJOR, 3 MINOR
+  - MINOR-1: RL Sharpe ratios in evidence table (Section 4.2) are self-reported by papers with known methodological weaknesses; caveats are included inline
+  - MINOR-2: Sentiment half-life table (Section 3.2) aggregates estimates across different methodologies and sample periods; treat as approximate
+  - MINOR-3: Large-cap Sharpe ratio estimates for signals (Section 1.1) are author-computed ranges synthesized from multiple papers with different sample periods; not point estimates from any single source
+- **Plan:** outputs/.plans/cross-sectional-signals.md
+- **Research files:**
+  - outputs/T1_equity_signals.md (~4,000 words, 28 references — equity signals)
+  - outputs/T2_mean_variance_optimization.md (~4,000 words, 28 references — MVO)
+  - outputs/T3_black_litterman_sentiment.md (~5,800 words, 30 references — BL + sentiment)
+  - outputs/T4_reinforcement_learning.md (~5,800 words, 17 references — RL)
+- **Cited version:** outputs/cross-sectional-signals-cited.md (~76 unified references)
+- **Verification report:** inline (provenance sidecar)
